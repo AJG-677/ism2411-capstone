@@ -12,4 +12,4 @@ The written findings are in [Capstone_Report_Final.pdf](Capstone_Report_Final.pd
 
 ## AI disclosure
 
-ChatGPT assisted with CSV preparation, pandas and Matplotlib code, debugging and verifying the chart exports, laying out the PDF, revising the conclusion, and drafting the video walkthrough from the project findings.
+ChatGPT assisted with, pandas and Matplotlib code, debugging, laying out the PDF
